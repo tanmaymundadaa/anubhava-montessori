@@ -21,7 +21,7 @@ const Footer = () => {
                     <h2 style={{ fontFamily: '"DM Serif Display", sans-serif', letterSpacing: "2px", fontSize: "31px" }} >ANUBHAVA MONTESSORI<span style={{ color: "#ff8943" }}>.</span></h2>
                     <p className="footer-discription" >We are is a child-centered learning <br /> space that inspires creativity, <br />independence, and holistic growth.</p>
                 </div>
-                <div className="f1-sub" style={{ marginLeft: "15%" }} >
+                <div className="f1-sub" >
                     <h2>Programs</h2>
                     <p className="f1-list">
                         <NavLink className={"f1-spans"} to="/about-us" >Toddler Program</NavLink>
