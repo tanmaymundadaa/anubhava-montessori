@@ -1,0 +1,54 @@
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+
+import "./Navbar.css";
+
+const Navbar = () => {
+    const navigate = useNavigate();
+    const [isOpen, setIsOpen] = useState(false);
+
+    const toggleMenu = () => {
+        setIsOpen(!isOpen);
+    };
+
+    return (
+
+        <header className="nav-main">
+
+            <div className="nav-header">
+
+                <h1 className="nav-logo" onClick={() => navigate("/")} >Anubhava Montessori <span>.</span></h1>
+
+                <div className="mobile-menu-icon" onClick={toggleMenu}>
+                    <i className={isOpen ? "fas fa-times" : "fas fa-bars"}></i>
+                </div>
+
+                <ul className={isOpen ? "nav-links active" : "nav-links"} >
+
+                    <li onClick={() => { navigate("/"); setIsOpen(false); }} >Home</li>
+                    <li onClick={() => {
+                        if (window.location.pathname === "/") {
+                            document.getElementById("learn_more")?.scrollIntoView({ behavior: "smooth" });
+                        } else {
+                            window.location.href = "/#learn_more";
+                        }
+                        setIsOpen(false);
+                    }}
+                    >Programs </li>
+                    <li onClick={() => { navigate("/about-us"); setIsOpen(false); }} >About Us</li>
+                    <li onClick={() => { navigate("/contact"); setIsOpen(false); }} >Contact Us</li>
+                    <li onClick={() => { navigate("/gallery"); setIsOpen(false); }} >Gallery</li>
+                    <li className="mobile-btn"><button className="get-started-btn-mobile" onClick={() => setIsOpen(false)}>Enroll Now</button></li>
+
+                </ul>
+
+                <button className="get-started-btn desktop-btn">Enroll Now</button>
+
+            </div>
+
+        </header>
+
+    );
+};
+
+export default Navbar;

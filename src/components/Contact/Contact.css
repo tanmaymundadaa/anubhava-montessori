@@ -1,0 +1,313 @@
+.partFour {
+    width: 100vw;
+    height: auto;
+    /* min-height: 90vh; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.contactP {
+    font-size: 21px !important;
+    font-weight: 600 !important;
+    margin: 0;
+}
+
+.contactUsDiv {
+    width: 100%;
+    max-width: 1440px;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contactPartOneMain {
+    width: 100%;
+    height: 40vh;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contactPartOne {
+    width: 40%;
+    /* height: 40vh; */
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.contactPartOneSub {
+    width: 90%;
+    max-width: 500px;
+    margin: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    font-family: "Poppins", sans-serif;
+    background-color: #fff;
+    color: #423137;
+    border-radius: 25px;
+}
+
+.contact-icons {
+    width: 20px;
+    height: 20px;
+    border-radius: 25px;
+    display: grid;
+    place-content: center;
+    padding: 25px !important;
+    margin: 10px;
+
+    /* Glassmorphism background */
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 3px 20px 0 rgba(255, 255, 255, 0.305);
+    transition: all 0.3s ease;
+    background-color: #423137;
+}
+
+.contact-icons i {
+    font-size: 30px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.c-info {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.c-info p {
+    margin: 0;
+}
+
+.contactPartOneSub div p {
+    font-weight: 500;
+}
+
+.contactForm {
+    width: 60%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    color: rgb(0, 0, 0);
+    /* background-color: #0251aa; */
+    /* padding: 20px; */
+    border-radius: 10px;
+}
+
+.contactForm h4 {
+    font-size: 41px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    margin-bottom: 15px;
+    margin-left: 20px;
+    color: white;
+}
+
+.inputsDiv {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    /* align-items: center; */
+    justify-content: space-evenly;
+    font-family: 'Poppins', sans-serif;
+}
+
+.inputsDivOne {
+    width: 25px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.inputsDivOneSub {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.inputsDivOneSubMsg {
+    display: none;
+}
+
+.inputsDivOneSub p {
+    margin-bottom: -1px;
+    font-weight: 600;
+    color: white !important;
+}
+
+.inputsDivOneSub div {
+    width: 100%;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.inputsDivOneSub div input {
+    width: 90%;
+    border: none;
+    outline: none;
+    margin-left: 12px;
+    font-weight: 600;
+}
+
+.inputsDivOneSub div textarea {
+    width: 90%;
+    border: none;
+    outline: none;
+    margin-left: 12px;
+    font-weight: 600;
+    display: none;
+}
+
+.contactPartTwo {
+    width: 90%;
+    height: auto;
+    border-radius: 10px;
+    margin: 0px auto;
+}
+
+.inputsDivTwo textarea {
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-left: 10px;
+    padding: 10px;
+}
+
+.inputsDivTwo p {
+    margin-bottom: -1px;
+    font-weight: 600;
+    color: white !important;
+    margin-left: 10px;
+}
+
+.submitContact {
+    width: 200px;
+    height: auto;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    background-color: #32221a;
+    border-radius: 10px;
+    outline: none;
+    font-weight: bolder;
+    font-size: 21px;
+    border: none;
+}
+
+@media screen and (max-width: 960px) {
+    .partFour {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .contactUsDiv {
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .contactPartOneMain {
+        flex-direction: column;
+        height: auto;
+        gap: 30px;
+    }
+
+    .contactPartOne {
+        width: 100%;
+        height: auto;
+        margin-bottom: 40px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contactPartOneSub {
+        width: 100%;
+        max-width: 400px;
+        flex-direction: row;
+        justify-content: flex-start;
+        padding: 10px;
+        border-radius: 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    .contactForm {
+        width: 95%;
+        padding: 30px 20px;
+        background-color: #32221a;
+        color: white;
+        border-radius: 30px;
+    }
+
+    .contactForm h4 {
+        margin-left: 0;
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .inputsDiv {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .inputsDivOne {
+        width: 100%;
+        margin-bottom: 0;
+    }
+
+    .inputsDivOneSub {
+        margin-bottom: 15px;
+    }
+
+    .inputsDivOneSub div input,
+    .inputsDivOneSub div textarea {
+        width: 100%;
+        padding: 12px;
+        border-radius: 12px;
+    }
+
+    .contactPartTwo {
+        width: 100%;
+    }
+
+    .inputsDivTwo textarea {
+        padding: 15px;
+        border-radius: 15px;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .submitContact {
+        width: 100%;
+        margin-top: 20px;
+        height: 50px;
+        background-color: #ff8943;
+        /* Highlight color for mobile CTA */
+        color: white;
+        border-radius: 25px;
+    }
+}

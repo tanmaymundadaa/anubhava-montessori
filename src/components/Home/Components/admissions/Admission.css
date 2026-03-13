@@ -1,0 +1,181 @@
+.admission-main {
+    width: 100%;
+    max-width: 1450px;
+    height: auto;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.admission-1 {
+    width: 50%;
+    height: 80vh;
+    padding-left: 50px;
+}
+
+.admission-txt {
+    font-size: 21px;
+    font-weight: 600;
+    border: 2px solid #32221a9c;
+    width: 210px;
+    padding: 10px 20px;
+    border-radius: 0px 25px 0px 25px;
+    cursor: pointer;
+}
+
+.admission-1 h1 {
+    font-size: 51px;
+    font-family: "DM Serif Display", serif;
+}
+
+.admission-1 h1 span {
+    color: #703c22;
+}
+
+.admission-sub-txt {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.admission-2 {
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.a1-img-div {
+    width: 100%;
+    height: auto;
+}
+
+.a1-img-div-sub {
+    width: 400px;
+    height: 350px;
+    background-color: #44a5ed;
+    margin: 0 auto;
+    border-radius: 0px 50px 0px 50px;
+}
+
+.a1-img-div-sub img {
+    width: 500px;
+    position: absolute;
+    margin-top: -150px;
+    margin-left: -50px;
+}
+
+.a1-cntnt-div {
+    width: 80%;
+    height: 150px;
+    border: 1px solid rgb(196, 90, 29);
+    background-color: #fff;
+    border-radius: 0px 50px 0px 50px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: -30px;
+}
+
+.a1-cntnt-div h2 {
+    font-size: 30px;
+    text-align: center;
+    font-family: "DM Serif Display", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+
+.a1-cntnt-div h2 span {
+    color: #ff8943;
+}
+
+.a1-cntnt-div p {
+    text-align: center;
+    position: relative;
+    top: -10px;
+    margin-right: 20px;
+    font-weight: 600;
+}
+
+.a1-cntnt-div img {
+    width: 80px;
+    height: 80px;
+    opacity: 0.5;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.a1-cntnt-div div {
+    width: calc(100% - 100px);
+}
+
+@media screen and (max-width: 960px) {
+    .admission-main {
+        flex-direction: column;
+        height: auto;
+        padding-top: 50px;
+        padding-bottom: 80px;
+        gap: 50px;
+    }
+
+    .admission-1,
+    .admission-2 {
+        width: 100%;
+        height: auto;
+        padding-left: 0;
+        align-items: center;
+        text-align: center;
+    }
+
+    .admission-1 {
+        margin-bottom: 0px;
+        padding: 0 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .admission-1 h1 {
+        font-size: 42px;
+        line-height: 1.2;
+    }
+
+    .admission-txt {
+        margin: 0 auto;
+    }
+
+    .a1-img-div-sub {
+        width: 90%;
+        height: auto;
+        min-height: 250px;
+        margin-bottom: 60px;
+        border-radius: 0 50px 0 50px;
+    }
+
+    .a1-img-div-sub img {
+        position: static;
+        width: 100%;
+        margin: 0;
+        transform: translateY(-30px) scale(1.1);
+    }
+
+    .a1-cntnt-div {
+        width: 90%;
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 30px 20px;
+        top: 0;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .a1-cntnt-div div {
+        width: 100%;
+    }
+}
