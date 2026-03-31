@@ -24,9 +24,9 @@ const Footer = () => {
                 <div className="f1-sub" >
                     <h2>Programs</h2>
                     <p className="f1-list">
-                        <NavLink className={"f1-spans"} to="/about-us" >Toddler Program</NavLink>
-                        <NavLink className={"f1-spans"} to="/contact" >Primary Program</NavLink>
-                        <NavLink className={"f1-spans"} to="/enroll-now" >Elementary Program</NavLink>
+                        <NavLink className={"f1-spans"} to="/programs/toddler-program" >Toddler Program</NavLink>
+                        <NavLink className={"f1-spans"} to="/programs/primary-program" >Primary Program</NavLink>
+                        <NavLink className={"f1-spans"} to="/programs/elementary-program" >Elementary Program</NavLink>
                     </p>
                 </div>
                 <div className="f1-sub" >
@@ -34,16 +34,18 @@ const Footer = () => {
                     <p className="f1-list">
                         <NavLink className={"f1-spans"} to="/" >Home</NavLink>
                         <NavLink className={"f1-spans"} to="/about-us" >About us</NavLink>
+                        <NavLink className={"f1-spans"} to="/montessori" >Montessori</NavLink>
+
+                        <NavLink className={"f1-spans"} to="/gallery" >Gallery</NavLink>
                         <NavLink className={"f1-spans"} to="/contact" >Contact us</NavLink>
-                        <NavLink className={"f1-spans"} to="/enroll-now" >Gallery</NavLink>
                     </p>
                 </div>
                 <div className="f1-sub" >
                     <h2>Socials</h2>
                     <p className="f1-list">
-                        <NavLink className={"socials-links"} to="/" ><i class="fa-brands fa-instagram glass-box"></i><span>@anubhava_montessori</span></NavLink>
-                        <NavLink className={"socials-links"} to="/" ><i className="fa-brands fa-youtube glass-box" /><span>Anubhava Montessori</span></NavLink>
-                        <NavLink className={"socials-links"} to="/" ><i className="fa-brands fa-facebook-f glass-box"></i><span>Anubhava Montessori</span></NavLink>
+                        <a className="socials-links" href="https://www.instagram.com/anubhava_montessori" target="_blank" rel="noreferrer"><i className="fa-brands fa-instagram glass-box"></i><span>@anubhava_montessori</span></a>
+                        <a className="socials-links" href="https://www.youtube.com/@AnubhavaMontessori" target="_blank" rel="noreferrer"><i className="fa-brands fa-youtube glass-box" /><span>Anubhava Montessori</span></a>
+                        <a className="socials-links" href="https://www.facebook.com/AnubhavaMontessori" target="_blank" rel="noreferrer"><i className="fa-brands fa-facebook-f glass-box"></i><span>Anubhava Montessori</span></a>
                     </p>
                 </div>
 
@@ -55,8 +57,8 @@ const Footer = () => {
             <div className="footer-2">
 
                 <div className="f2-sub" style={{ textAlign: "left" }}>
-                    <NavLink className={"f2-links"}><span style={{ fontWeight: "300" }}>Privacy Policy</span></NavLink>
-                    <NavLink className={"f2-links"}><span style={{ fontWeight: "300" }}>Terms of Use</span></NavLink>
+                    <NavLink className={"f2-links"} to="/privacy-policy"><span style={{ fontWeight: "300" }}>Privacy Policy</span></NavLink>
+                    <NavLink className={"f2-links"} to="/terms-of-use"><span style={{ fontWeight: "300" }}>Terms of Use</span></NavLink>
                 </div>
 
                 <div className="f2-sub" >

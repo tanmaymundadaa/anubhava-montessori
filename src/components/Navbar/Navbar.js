@@ -36,6 +36,8 @@ const Navbar = () => {
                     }}
                     >Programs </li>
                     <li onClick={() => { navigate("/about-us"); setIsOpen(false); }} >About Us</li>
+                    <li onClick={() => { navigate("/montessori"); setIsOpen(false); }} >Montessori</li>
+
                     <li onClick={() => { navigate("/contact"); setIsOpen(false); }} >Contact Us</li>
                     <li onClick={() => { navigate("/gallery"); setIsOpen(false); }} >Gallery</li>
                     <li className="mobile-btn"><button className="get-started-btn-mobile" onClick={() => setIsOpen(false)}>Enroll Now</button></li>

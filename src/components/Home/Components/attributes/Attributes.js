@@ -16,16 +16,18 @@ const Attributes = () => {
         <div className="am-2" >
 
             <div className="am-2-sub" >
-                <img style={{ transform: "scale(0.9)", position: "relative", top: "20px" }} alt="attribute" src={Img1} />
+                <img className="attr-img-1" alt="attribute" src={Img1} />
                 <h4>Practical Learning</h4>
                 <p>I learn by doing</p>
             </div>
 
+
             <div className="am-2-sub" >
-                <img style={{ transform: "scale(1.3)" }} alt="attribute" src={Img2} />
-                <h4 style={{ position: "relative", top: "60px" }} >Freedom to Explore</h4>
-                <p style={{ position: "relative", top: "60px" }}  >I discover things everyday</p>
+                <img className="attr-img-2" alt="attribute" src={Img2} />
+                <h4 className="attr-h4-2" >Freedom to Explore</h4>
+                <p className="attr-p-2"  >I discover things everyday</p>
             </div>
+
 
             <div className="am-2-sub" >
                 <img alt="attribute" src={Img3} />
