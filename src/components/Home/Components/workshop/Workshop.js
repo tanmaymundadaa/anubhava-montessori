@@ -8,7 +8,7 @@ const Workshop = () => {
         <img className="workshop-photo" src={Photo} alt="img" />
 
         <div className="wm-2" >
-            <p style={{ width: "160px", marginTop: "50px" }} className="admission-txt" >Upcoming Event</p>
+            <p style={{ marginTop: "50px" }} className="admission-txt" >Upcoming Event</p>
 
             <h1>Building children <br />one at a time</h1>
 

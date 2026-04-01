@@ -87,16 +87,17 @@ const About = () => {
                 <div className="about-s2-1">
                     <h1>The Anubhava Story</h1>
                     <div>
-                        <p style={{ fontWeight: "600", lineHeight: "25px" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>At Anubhava Montessori,</span> we believe that education is not just about academics but about nurturing the whole child. Rooted in the vision of Dr. Maria Montessori, our school was founded in [Year of Establishment] with the mission to create a safe, inspiring, and enriching environment for children to explore, discover, and grow.</p>
-                        <p style={{ fontWeight: "600", lineHeight: "25px" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>Located in [City/Area Name],</span> our campus has been thoughtfully designed to provide children with a balance of structured learning and creative freedom. From the moment a child steps into our environment, they are encouraged to develop independence, confidence, and a deep love for learning.</p>
-                        <p style={{ fontWeight: "600", lineHeight: "25px" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>Anubhava began as a small initiative by [Founder’s Name(s)],</span> driven by the passion to bring authentic Montessori education to the community. Over the years, it has grown into a nurturing space trusted by parents for its holistic approach, blending traditional Montessori principles with modern educational insights.</p>
+                        <p style={{ fontWeight: "600", lineHeight: "25px", marginBottom: "30px" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>Founded in 2014 in Hyderabad,</span> Anubhava Montessori School was born from a vision to create a rich, resourceful schooling environment that nurtures every child’s innate curiosity. Guided by the Montessori philosophy, we respect the child’s natural development and foster a love for learning through a prepared environment that encourages independence, self‑direction, and hands‑on exploration.</p>
+                        <p style={{ fontWeight: "600", lineHeight: "25px", marginBottom: "30px" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>At Anubhava Montessori House of Children,</span> the core ethos revolves around respect for the child and a child‑led approach to learning within a carefully prepared environment. We believe every child is an innate learner, driven by interest and a desire to explore. By honouring this natural impulse, we create a space where independence, self‑discipline, and confidence flourish.</p>
+                        <p style={{ fontWeight: "600", lineHeight: "25px", marginBottom: "30px" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>We offer</span>  Montessori Toddler - Play group (1.5yr – 2.5 yr),Montessori Preschool -Nursery, PP1, PP2 (2.5 yr – 6 yr), and Montessori Elementary- Primary (6 yr – 12yr) programmes - Grade 1 - Grade 6, available in half‑day and full‑day sessions.</p>
                     </div>
                     <div className="about-points">
-                        <p><i className="fa-solid fa-chevron-right"></i> <span>Child-Centered Learning</span> – Personalized education where each child learns at their own pace.</p>
-                        <p><i className="fa-solid fa-chevron-right"></i> <span>Authentic Montessori Materials</span> – Hands-on tools that make abstract concepts easy to understand. </p>
-                        <p><i className="fa-solid fa-chevron-right"></i> <span>Holistic Development</span> – Equal focus on academics, creativity, emotional well-being, and social skills. </p>
-                        <p><i className="fa-solid fa-chevron-right"></i> <span>Prepared Environment</span> – Classrooms designed to encourage collaboration, exploration, and discovery.</p>
+                        <p style={{ fontWeight: "800", marginBottom: "5px", fontSize: "18px", color: "#ff8943" }}>Core Principles :</p>
+                        <p><i className="fa-solid fa-chevron-right"></i> <span>Independence & Self‑Directed Learning:</span> Children choose activities that match their interests and developmental stage, fostering intrinsic motivation.</p>
+                        <p><i className="fa-solid fa-chevron-right"></i> <span>Hands‑On, Self‑Correcting Materials:</span> Montessori tools enable children to discover concepts, recognize mistakes, and refine understanding independently. </p>
+                        <p><i className="fa-solid fa-chevron-right"></i> <span>Holistic Development:</span> Our curriculum nurtures physical, social, emotional, and cognitive growth through practical life, sensorial, language, mathematics, and cultural activities.</p>
                     </div>
+
 
                 </div>
                 <div className="about-s2-2">
@@ -106,38 +107,108 @@ const About = () => {
                 </div>
 
             </div>
+            <div style={{ marginTop: "40px" }}>
+                <p style={{ fontWeight: "600", lineHeight: "25px", marginBottom: "30px", textAlign: "justify" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>The Prepared Environment:</span> Our classrooms are thoughtfully arranged with child‑size furniture, organized materials, encouraging exploration and concentration. Teachers act as guides, observing each child’s needs and gently scaffolding learning without interrupting the flow of discovery.</p>
+                <p style={{ fontWeight: "600", lineHeight: "25px", marginBottom: "30px", textAlign: "justify" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>Outcomes:</span> This approach cultivates critical thinking, problem‑solving skills, and a lifelong love for learning. Children emerge with confidence, empathy, and the ability to collaborate—qualities that prepare them for future academic challenges and life beyond school. They enhance academic performance, particularly in reading and mathematics, with these benefits enduring over time.</p>
+            </div>
 
             <div className="attributes-main" >
 
                 <div className="am-1" >
-                    <h4>Where everyday is a new <span>Adventure</span></h4>
-                    <h2>Our set of <span>Activities</span></h2>
                 </div>
 
-                <div className="services-2">
-
-                    <div className="services-2-sub scale-1" style={{ backgroundImage: `url(${Img1})` }} >
-                        <h4 style={{ textAlign: "center", marginLeft: "0" }} >Practical <br /> <span>Exercises</span></h4>
+                {/* Toddler Areas */}
+                <div className="area-section">
+                    <div className="am-1 area-header">
+                        <h4>Our set of <span>Activities</span></h4>
+                        <h2><span>Toddler</span> Areas</h2>
                     </div>
-                    <div className="services-2-sub scale-1" style={{ backgroundImage: `url(${Img2})` }} >
-                        <h4 style={{ textAlign: "center", marginLeft: "0" }} >Sensorial <br /> <span>Exercises</span></h4>
+                    <div className="attribute-grid">
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-2"><i className="fa-solid fa-shapes"></i></div>
+                            <p>Sensorial</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-3"><i className="fa-solid fa-spell-check"></i></div>
+                            <p>Language</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-1"><i className="fa-solid fa-hands-bubbles"></i></div>
+                            <p>Exercises of Practical Life</p>
+                        </div>
                     </div>
-                    <div className="services-2-sub scale-1" style={{ backgroundImage: `url(${Img3})` }} >
-                        <h4 style={{ textAlign: "center", marginLeft: "0" }} >Mathematics <br /> <span>Exercises</span></h4>
-                    </div>
-
                 </div>
 
-                <div className="services-2" style={{ justifyContent: "center", marginTop: "50px" }}>
-
-                    <div className="services-2-sub scale-1" style={{ backgroundImage: `url(${Img4})`, marginRight: "20px" }} >
-                        <h4 style={{ textAlign: "center", marginLeft: "0" }} >Language <br /> <span>Exercises</span></h4>
+                {/* Montessori Areas */}
+                <div className="area-section">
+                    <div className="am-1 area-header">
+                        <h2><span>Montessori</span> Areas</h2>
                     </div>
-                    <div className="services-2-sub scale-1" style={{ backgroundImage: `url(${Img5})`, marginLeft: "20px" }} >
-                        <h4 style={{ textAlign: "center", marginLeft: "0" }} >Cultural <br /> <span>Exercises</span></h4>
+                    <div className="attribute-grid">
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-5"><i className="fa-solid fa-cube"></i></div>
+                            <p>Sensorial</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-1"><i className="fa-solid fa-calculator"></i></div>
+                            <p>Number Work</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-2"><i className="fa-solid fa-language"></i></div>
+                            <p>Language</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-3"><i className="fa-solid fa-globe"></i></div>
+                            <p>Culture</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-4"><i className="fa-solid fa-bucket"></i></div>
+                            <p>Exercises of Practical Life</p>
+                        </div>
                     </div>
-
                 </div>
+
+                {/* Elementary Areas */}
+                <div className="area-section">
+                    <div className="am-1 area-header">
+                        <h2><span>Elementary</span> Areas</h2>
+                    </div>
+                    <div className="attribute-grid-large">
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-6"><i className="fa-solid fa-mountain-sun"></i></div>
+                            <p>Geography</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-4"><i className="fa-solid fa-landmark"></i></div>
+                            <p>History</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-1"><i className="fa-solid fa-microscope"></i></div>
+                            <p>Biology</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-2"><i className="fa-solid fa-draw-polygon"></i></div>
+                            <p>Geometry</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-3"><i className="fa-solid fa-plus-minus"></i></div>
+                            <p>Maths</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-4"><i className="fa-solid fa-palette"></i></div>
+                            <p>Art & Music</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-5"><i className="fa-solid fa-flask"></i></div>
+                            <p>Physics & Chemistry</p>
+                        </div>
+                        <div className="attribute-item">
+                            <div className="attribute-circle color-6"><i className="fa-solid fa-book-open"></i></div>
+                            <p>Languages (English/Hindi/Telugu)</p>
+                        </div>
+                    </div>
+                </div>
+
 
             </div>
 
@@ -152,38 +223,38 @@ const About = () => {
 
                     <NavLink to="about/team" className="about-cards" >
                         <img alt="attribute" src={UserIcon} />
-                        <h4>Name</h4>
-                        <p>Designation</p>
+                        <h4>Ms Varsha Sharma</h4>
+                        <p>Founder Director (Montessori Directress)</p>
                     </NavLink>
 
                     <NavLink to="about/team" className="about-cards" >
                         <img alt="attribute" src={UserIcon} />
-                        <h4>Name</h4>
-                        <p>Designation</p>
+                        <h4>Ms Syeda Khudsia Quadri</h4>
+                        <p>Principal (Montessori Directress)</p>
                     </NavLink>
 
                     <NavLink to="about/team" className="about-cards" >
                         <img alt="attribute" src={UserIcon} />
-                        <h4>Name</h4>
-                        <p>Designation</p>
+                        <h4>Ms Alisha Rupani</h4>
+                        <p>Montessori Directress</p>
                     </NavLink>
 
                     <NavLink to="about/team" className="about-cards" >
                         <img alt="attribute" src={UserIcon} />
-                        <h4>Name</h4>
-                        <p>Designation</p>
+                        <h4>Ms Amina Gilani</h4>
+                        <p>Assistant Directress </p>
                     </NavLink>
 
                     <NavLink to="about/team" className="about-cards" >
                         <img alt="attribute" src={UserIcon} />
-                        <h4>Name</h4>
-                        <p>Designation</p>
+                        <h4>Ms Simran Dodhiya</h4>
+                        <p>Assistant Directress</p>
                     </NavLink>
 
                     <NavLink to="about/team" className="about-cards" >
                         <img alt="attribute" src={UserIcon} />
-                        <h4>Name</h4>
-                        <p>Designation</p>
+                        <h4>Ms Jyothi Pendiyal</h4>
+                        <p>Learning Facilitator, Telugu</p>
                     </NavLink>
 
                 </div>

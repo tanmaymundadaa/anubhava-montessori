@@ -27,7 +27,7 @@ const Hero = () => {
                     <p><i className="fa-solid fa-check"></i> Holistic Development</p>
                 </div>
 
-                <button className="start-btn" onClick={() => document.getElementById("learn_more")?.scrollIntoView({ behavior: "smooth" })} >Start Learning <i className="fa-solid fa-arrow-up"></i></button>
+                <button className="start-btn" onClick={() => window.open("https://api.whatsapp.com/send?phone=919246182801&text=" + encodeURIComponent("Hello, I want to enquire for admissions \uD83D\uDCDA"), "_blank")} >Enroll Now <i className="fa-solid fa-arrow-up"></i></button>
 
                 {/* <p className="hero-tagline" >We just don't give our students only <br />lecture but real life experiences.</p> */}
 

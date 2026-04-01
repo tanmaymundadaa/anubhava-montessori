@@ -23,6 +23,11 @@
     margin-top: 50px;
     font-size: 41px;
     font-family: "DM Serif Display", serif;
+    margin-bottom: 40px;
+}
+
+.about-s2-1 h1 span {
+    font-size: 35px;
 }
 
 .about-s2-1 p {

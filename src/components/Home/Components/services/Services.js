@@ -14,8 +14,8 @@ const Services = () => {
         <div className="services-1">
 
             <h2>Smart and clever kids <br /> ready to <span>fly high !</span></h2>
-            <p>Let them grow with us,<br /> We teach One 'Smart Lesson' at a time!</p>
-            <button className="get-started-btn">Enroll Now <i className="fa-solid fa-arrow-up"></i></button>
+            <p>The education of even a small child,<br /> therefore, does not aim at preparing <br /> him for school, but for life.</p>
+            <button className="get-started-btn" onClick={() => window.open("https://api.whatsapp.com/send?phone=919246182801&text=" + encodeURIComponent("Hello, I want to enquire for admissions \uD83D\uDCDA"), "_blank")}>Enroll Now <i className="fa-solid fa-arrow-up"></i></button>
 
         </div>
 

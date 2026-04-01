@@ -18,9 +18,12 @@ const Footer = () => {
             <div className="footer-1">
 
                 <div className="f1-sub" style={{ marginTop: "-10px" }} >
-                    <h2 style={{ fontFamily: '"DM Serif Display", sans-serif', letterSpacing: "2px", fontSize: "31px" }} >ANUBHAVA MONTESSORI<span style={{ color: "#ff8943" }}>.</span></h2>
-                    <p className="footer-discription" >We are is a child-centered learning <br /> space that inspires creativity, <br />independence, and holistic growth.</p>
+                    <h2 style={{ fontFamily: '"DM Serif Display", sans-serif', letterSpacing: "2px", fontSize: "31px" }} >ANUBHAVA <br/> MONTESSORI<span style={{ color: "#ff8943" }}>.</span></h2>
+                    <p className="footer-discription" >
+                        Our school is a place where we respect each child’s personality, where their potential is nurtured and their unique and natural sense of wonder is encouraged and celebrated. <br />
+                    </p>
                 </div>
+
                 <div className="f1-sub" >
                     <h2>Programs</h2>
                     <p className="f1-list">
@@ -36,16 +39,16 @@ const Footer = () => {
                         <NavLink className={"f1-spans"} to="/about-us" >About us</NavLink>
                         <NavLink className={"f1-spans"} to="/montessori" >Montessori</NavLink>
 
-                        <NavLink className={"f1-spans"} to="/gallery" >Gallery</NavLink>
+                        <span className={"f1-spans"} style={{ cursor: "default" }}>Gallery</span>
                         <NavLink className={"f1-spans"} to="/contact" >Contact us</NavLink>
                     </p>
                 </div>
                 <div className="f1-sub" >
                     <h2>Socials</h2>
                     <p className="f1-list">
-                        <a className="socials-links" href="https://www.instagram.com/anubhava_montessori" target="_blank" rel="noreferrer"><i className="fa-brands fa-instagram glass-box"></i><span>@anubhava_montessori</span></a>
-                        <a className="socials-links" href="https://www.youtube.com/@AnubhavaMontessori" target="_blank" rel="noreferrer"><i className="fa-brands fa-youtube glass-box" /><span>Anubhava Montessori</span></a>
-                        <a className="socials-links" href="https://www.facebook.com/AnubhavaMontessori" target="_blank" rel="noreferrer"><i className="fa-brands fa-facebook-f glass-box"></i><span>Anubhava Montessori</span></a>
+                        <a className="socials-links" href="https://www.instagram.com/amhoc_montessori/" target="_blank" rel="noreferrer"><i className="fa-brands fa-instagram glass-box"></i><span>@amhoc_montessori</span></a>
+                        <a className="socials-links" href="https://www.youtube.com/" target="_blank" rel="noreferrer"><i className="fa-brands fa-youtube glass-box" /><span>Anubhava Montessori</span></a>
+                        <a className="socials-links" href="https://www.facebook.com/" target="_blank" rel="noreferrer"><i className="fa-brands fa-facebook-f glass-box"></i><span>Anubhava Montessori</span></a>
                     </p>
                 </div>
 

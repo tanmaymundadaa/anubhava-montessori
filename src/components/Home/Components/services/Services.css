@@ -53,6 +53,14 @@
     background-position: center;
     background-repeat: no-repeat;
     cursor: pointer;
+    position: relative;
+    padding-top: 40px;
+}
+
+.services-2-sub .get-started-btn {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
 }
 
 .services-2-sub {
@@ -100,16 +108,14 @@
         margin-bottom: 0;
         border-radius: 30px;
         padding: 40px 0;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
+        display: block; /* Change from flex to block to allow absolute positioning of button */
         height: 400px;
+        position: relative;
     }
 
     .services-2-sub h4 {
-        margin-left: 0;
-        text-align: center;
+        margin-left: 40px;
+        text-align: left;
         font-size: 28px;
         margin-bottom: 20px;
     }
@@ -117,6 +123,9 @@
     .services-2-sub .get-started-btn {
         margin: 0;
         margin-top: 0;
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
     }
 }
 
@@ -133,9 +142,21 @@
 
     .services-2-sub {
         height: 350px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
     }
 
     .services-2-sub h4 {
         font-size: 24px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .services-2-sub .get-started-btn {
+        position: static;
+        margin-top: 20px;
     }
 }

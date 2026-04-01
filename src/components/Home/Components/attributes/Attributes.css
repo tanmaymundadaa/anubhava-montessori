@@ -12,9 +12,9 @@
 }
 
 .am-1 {
-    margin-bottom: 50px;
     width: 90%;
     max-width: 1000px;
+    margin: 0 auto 50px auto;
 }
 
 .am-1 h4 {
@@ -106,6 +106,12 @@
     .am-2-sub img {
         width: 60%;
         max-width: 200px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .am-1 h2 {
+        font-size: 32px;
     }
 }
 

@@ -22,17 +22,13 @@ const ElementaryProgram = () => {
             <div className="about-sec-1">
 
                 <div className="about-s2-1">
-                    <h1>The Elementary Program</h1>
+                    <h1 style={{ fontSize: "35px" }}>The Elementary Montessori Programme <br/> <span>(Ages 6 – 12 years)</span></h1>
                     <div>
-                        <p style={{ fontWeight: "600", lineHeight: "25px" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>Elementary children</span> are eager to understand the “why” behind everything. This program encourages critical thinking, problem-solving, and deeper intellectual exploration.</p>
+                        <p style={{ fontWeight: "600", lineHeight: "30px", marginBottom: "50px", textAlign: "justify" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>The Elementary Programme</span> ignites the child’s curiosity and reasoning by connecting learning to the big picture of life and the universe. Through hands-on projects and collaborative exploration, children develop critical thinking, creativity, and a strong moral compass. They gain freedom to discover their passions.</p>
+                        <p style={{ fontWeight: "600", lineHeight: "30px", marginBottom: "50px", textAlign: "justify" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>Your elementary age child</span> has a strong drive for social connection. He is starting to develop deeper friendships and a connection to the community around him. Instead, we embrace your child’s natural need for social exploration by giving lessons in small groups and encouraging children to work with a variety of others on follow up projects and research into subjects of intense interest.</p>
+                        <p style={{ fontWeight: "600", lineHeight: "30px", marginBottom: "50px", textAlign: "justify" }}><span style={{ background: "#ff8843a5", paddingLeft: "5px" }}>The starting point</span> for all courses of study is the “Great Lessons;” these impressionistic and scientific stories give your child the “big picture” of astronomy, earth science, geography, physics, biology, history, anthropology, cultural and social studies, language, math, music and art. Meaningful learning happens when children understand the “why” as much as the “what”— and are inspired to learn even more on their own.</p>
                     </div>
-                    <div className="about-points">
-                        <p><i className="fa-solid fa-chevron-right"></i> <span>Focus Areas:</span> Advanced mathematics, language, science, geography, history, arts, and cultural studies.</p>
-                        <p><i className="fa-solid fa-chevron-right"></i> <span>Montessori Materials:</span> Hands-on projects and research-based learning inspire children to think independently and connect ideas across subjects.</p>
-                        <p><i className="fa-solid fa-chevron-right"></i> <span>Environment: </span> Emphasis on teamwork, responsibility, and respect for others prepares children for real-world challenges. </p>
-                    </div>
-                    <p style={{ marginTop: "50px" }} >✨ The Elementary Program empowers children to become self-motivated learners, capable of independent thought, empathy, and a strong sense of responsibility.</p>
-                    <button className="start-btn" onClick={() => document.getElementById("learn_more")?.scrollIntoView({ behavior: "smooth" })} >Enroll Now <i className="fa-solid fa-arrow-up"></i></button>
+                    <button className="start-btn" style={{ marginTop: "80px" }} onClick={() => window.open("https://api.whatsapp.com/send?phone=919246182801&text=" + encodeURIComponent("Hello, I want to enquire for admissions \uD83D\uDCDA"), "_blank")} >Enroll Now <i className="fa-solid fa-arrow-up"></i></button>
                 </div>
                 <div className="about-s2-2">
                     <div className="pi-elementary">

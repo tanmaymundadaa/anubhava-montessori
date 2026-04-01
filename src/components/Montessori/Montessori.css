@@ -13,9 +13,9 @@
 
 .quote-box {
     background-color: #FACF23;
-    padding: 60px 40px;
     border-radius: 0px 50px 0px 50px;
     text-align: center;
+    margin-bottom: 100px;
 }
 
 .quote-box h1 {
@@ -23,6 +23,7 @@
     font-size: 48px;
     margin-bottom: 20px;
     font-weight: 400;
+    padding-top: 20px;
 }
 
 .quote-box p {
@@ -31,6 +32,7 @@
     max-width: 800px;
     margin: 0 auto;
     font-weight: 500;
+    padding-bottom: 20px;
 }
 
 .training-content {

@@ -39,12 +39,12 @@ const Navbar = () => {
                     <li onClick={() => { navigate("/montessori"); setIsOpen(false); }} >Montessori</li>
 
                     <li onClick={() => { navigate("/contact"); setIsOpen(false); }} >Contact Us</li>
-                    <li onClick={() => { navigate("/gallery"); setIsOpen(false); }} >Gallery</li>
-                    <li className="mobile-btn"><button className="get-started-btn-mobile" onClick={() => setIsOpen(false)}>Enroll Now</button></li>
+                    <li style={{ cursor: "default" }} >Gallery</li>
+                    <li className="mobile-btn"><button className="get-started-btn-mobile" onClick={() => { setIsOpen(false); window.open("https://api.whatsapp.com/send?phone=919246182801&text=" + encodeURIComponent("Hello, I want to enquire for admissions \uD83D\uDCDA"), "_blank"); }}>Enroll Now</button></li>
 
                 </ul>
 
-                <button className="get-started-btn desktop-btn">Enroll Now</button>
+                <button className="get-started-btn desktop-btn" onClick={() => window.open("https://api.whatsapp.com/send?phone=919246182801&text=" + encodeURIComponent("Hello, I want to enquire for admissions \uD83D\uDCDA"), "_blank")}>Enroll Now</button>
 
             </div>
 

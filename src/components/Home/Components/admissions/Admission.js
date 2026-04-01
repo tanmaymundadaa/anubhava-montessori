@@ -14,7 +14,7 @@ const Admission = () => {
 
             <p className="admission-sub-txt" >Encourage kids to think critically, be creative and <br /> solve problems for a better future.</p>
 
-            <button style={{marginTop:"105px"}} className="start-btn" >Get Educated <i className="fa-solid fa-arrow-up"></i></button>
+            <button style={{marginTop:"105px"}} className="start-btn" onClick={() => window.open("https://api.whatsapp.com/send?phone=919246182801&text=" + encodeURIComponent("Hello, I want to enquire for admissions \uD83D\uDCDA"), "_blank")} >Get Educated <i className="fa-solid fa-arrow-up"></i></button>
 
         </div>
 
