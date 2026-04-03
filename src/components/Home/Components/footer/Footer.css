@@ -127,10 +127,11 @@
     background-color: #fff;
     border-radius: 25px;
     height: 32px;
-    width: 90%;
+    width: 100%;
     margin-top: 20px;
     text-decoration: none;
     display: flex;
+    padding-right: 15px;
 }
 
 .socials-links span {

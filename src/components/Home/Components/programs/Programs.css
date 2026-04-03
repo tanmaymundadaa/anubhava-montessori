@@ -50,6 +50,16 @@
     margin-top: 20px;
 }
 
+.pm-1-btn {
+    position: relative;
+    top: 20px;
+}
+
+.pm-2-btn {
+    position: relative;
+    top: 50px;
+}
+
 .rocket-img {
     position: absolute;
     width: 300px;
@@ -101,6 +111,12 @@
     .pm-2 button {
         margin-left: 30px;
         margin-right: 30px;
+    }
+
+    .pm-1-btn,
+    .pm-2-btn {
+        position: static;
+        margin-top: 30px;
     }
 
     .pm-1 h1,
