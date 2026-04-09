@@ -81,12 +81,13 @@
     .attributes-main {
         height: auto;
         padding-bottom: 80px;
-        padding-top: 40px;
+        padding-top: 20px;
     }
 
     .am-1 h2 {
         font-size: 42px;
         line-height: 1.2;
+        margin-top: -10px;
     }
 
     .am-2 {
@@ -141,5 +142,10 @@
 
     .attr-img-1 {
         top: 0;
+        transform: scale(1);
+    }
+
+    .attr-img-2 {
+        transform: scale(1);
     }
 }

@@ -142,21 +142,10 @@
 
     .services-2-sub {
         height: 350px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        padding: 0;
+        padding-top: 40px;
     }
 
     .services-2-sub h4 {
         font-size: 24px;
-        margin-left: 0;
-        text-align: center;
-    }
-
-    .services-2-sub .get-started-btn {
-        position: static;
-        margin-top: 20px;
     }
 }

@@ -19,7 +19,7 @@ const Contact = () => {
             <div id="contact" className="partFour">
 
 
-                <div style={{ marginTop: "50px" }} className="am-1" >
+                <div className="am-1 contact-header" >
                     {/* <h4>Your child's <span>holistic journey</span> begins here</h4> */}
                     <h2><span>Reach</span> out to us</h2>
                 </div>
