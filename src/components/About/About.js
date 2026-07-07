@@ -11,11 +11,7 @@ import Navbar from "../Navbar/Navbar";
 import Footer from "../Home/Components/footer/Footer";
 
 // Images
-import Img1 from "./images/20.webp";
-import Img2 from "./images/21.webp";
-import Img3 from "./images/22.webp";
-import Img4 from "./images/23.webp";
-import Img5 from "./images/24.webp";
+
 import UserIcon from "./images/userIcon.webp";
 
 import Female from "./images/4.png";

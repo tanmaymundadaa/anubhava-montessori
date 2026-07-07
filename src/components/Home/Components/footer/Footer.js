@@ -3,9 +3,7 @@ import { NavLink } from "react-router-dom";
 import "./Footer.css";
 
 // Images
-import Insta from "./images/instagram.png";
-import Youtube from "./images/youtube.png";
-import FB from "./images/facebook.png";
+
 
 const Footer = () => {
 

@@ -8,7 +8,7 @@ import Notebook from "./images/notebook.webp";
 import Backpack from "./images/backpack.webp";
 import Yash from "./images/yash.webp";
 import Yashika from "./images/yashika.webp";
-import Plane from "./images/plane.webp";
+
 
 const Hero = () => {
 
